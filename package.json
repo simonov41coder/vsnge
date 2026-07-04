@@ -1,0 +1,14 @@
+{
+  "name": "fff",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "simo",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "minecraft-data": "^3.111.0",
+    "minecraft-protocol": "^1.66.2",
+    "mineflayer": "^4.37.1",
+    "prismarine-chunk": "^1.40.0"
+  }
+}
